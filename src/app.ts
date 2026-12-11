@@ -90,7 +90,8 @@ app.get(
   (req: Request, res: Response) => {
     res.status(200).json({
       success: true,
-      message: "Welcome to the Course & Enrollment Management API",
+      message:
+        "Welcome to the Course & Enrollment Management API, visit /api-docs",
       status: "Healthy",
       timestamp: new Date().toISOString(),
     });
